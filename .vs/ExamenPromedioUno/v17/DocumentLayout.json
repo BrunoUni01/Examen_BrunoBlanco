@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|c:\\users\\alumnotlsch\\source\\repos\\examenpromediouno\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|solutionrelative:juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|c:\\users\\alumnotlsch\\source\\repos\\examenpromediouno\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|solutionrelative:enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|c:\\users\\alumnotlsch\\source\\repos\\examenpromediouno\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|solutionrelative:jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|c:\\users\\alumnotlsch\\source\\repos\\examenpromediouno\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E4403-AA26-474D-9987-64FDDF70EA3C}|ExamenPromedioUno.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Juego.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Juego.cs",
+              "RelativeDocumentMoniker": "Juego.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Juego.cs",
+              "RelativeToolTip": "Juego.cs",
+              "ViewState": "AQIAAKMAAAAAAAAAAAAuwKwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:24:45.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enemigo.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Enemigo.cs",
+              "RelativeDocumentMoniker": "Enemigo.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Enemigo.cs",
+              "RelativeToolTip": "Enemigo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwBAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:17:55.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Jugador.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Jugador.cs",
+              "RelativeDocumentMoniker": "Jugador.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Jugador.cs",
+              "RelativeToolTip": "Jugador.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA0AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:17:40.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\ExamenPromedioUno\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:12:27.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

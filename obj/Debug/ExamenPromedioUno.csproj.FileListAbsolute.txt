@@ -1,0 +1,7 @@
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\bin\Debug\ExamenPromedioUno.exe.config
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\bin\Debug\ExamenPromedioUno.exe
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\bin\Debug\ExamenPromedioUno.pdb
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\obj\Debug\ExamenPromedioUno.csproj.AssemblyReference.cache
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\obj\Debug\ExamenPromedioUno.csproj.CoreCompileInputs.cache
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\obj\Debug\ExamenPromedioUno.exe
+C:\Users\alumnotlsch\source\repos\ExamenPromedioUno\obj\Debug\ExamenPromedioUno.pdb
